@@ -1,0 +1,62 @@
+.login-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .login-popup {
+    width: 380px;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+  }
+  
+  .login-popup input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    box-sizing: border-box;
+  }
+  
+  .login-popup button {
+    width: 100%;
+    padding: 12px;
+    cursor: pointer;
+  }
+  .close-btn {
+    float: right;
+    border: none;
+    background: none;
+    font-size: 16px;
+    cursor: pointer;
+    position: relative;
+    color: #f00;
+    width: 25px !important;
+    background: #ff000080;
+    border-radius: 50px;
+    padding: 5px;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+    /* margin-top: 5px; */
+    margin: 0px;
+  }
+  .s_form_l{
+    border: none;
+    background: var(--btn);
+    color: #000;
+    border-radius: var(--border_r);
+  }
+  .s_form_l:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }

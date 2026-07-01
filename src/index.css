@@ -1,0 +1,140 @@
+:root { 
+  --btn : #fbb931;
+  --body_bf:#161616;
+  --hd_bg:#000;
+  --border_r:6px
+}
+
+ * {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+ }
+
+html ,body {
+  margin: 0;
+  background: var(--body_bf);
+  overflow-x: hidden;
+  width: 100%;
+
+}
+body::-webkit-scrollbar{
+  display: none;
+}
+  .m_view{
+    display: none;
+  }
+  .d_view{
+    display: block;
+  }
+  .dashboard{
+    display:flex;
+    min-height:100vh;
+    background:#10141d;
+    margin-top: 60px;
+}
+
+.sidebar{
+    width:260px;
+    background:#1b2330;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+}
+
+.sidebar a{
+    color:#fff;
+    text-decoration:none;
+    padding:14px;
+    margin-bottom:10px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.sidebar a:hover{
+    background:#2c3a50;
+}
+
+.sidebar a.active{
+    background:#ffb400;
+    color:#000;
+    font-weight:bold;
+}
+
+.dashboard-content{
+    flex:1;
+    padding:30px;
+    color:#fff;
+}
+@media (max-width: 991px) {
+  .dashboard {
+    margin-top: 60px;
+  }
+
+  .sidebar {
+    width: 200px;
+    padding: 15px;
+  }
+
+  .dashboard-content {
+    padding: 20px;
+  }
+}
+@media (max-width: 767px) {
+    
+    .sidebar{
+        width:100% !important;
+        flex-direction:row !important;   
+         display:flex; 
+        overflow-x:auto;
+        white-space:nowrap;
+        gap:10px;
+        padding:10px;
+        scrollbar-width:none;
+        -ms-overflow-style:none;
+      }
+    
+  .sidebar::-webkit-scrollbar{
+    display:none;
+  }
+  .sidebar a{
+    flex:0 0 auto;
+    min-width:150px;
+    text-align:center;
+    border-radius:8px;
+    padding:12px 16px;
+    text-decoration:none;
+    color:#fff;
+    background:#1b2330;
+    transition:.3s;
+    margin-bottom: 0 !important;
+  }
+
+  .sidebar a.active{
+    background:#ffb400;
+    color:#000;
+    font-weight:bold;
+  }
+      .dashboard{
+        flex-direction:column;
+      }
+      .m_view{
+        display: block !important;
+      }
+      .d_view{
+        display: none !important;
+      }
+}
+@media (max-width: 480px) {    
+  .sidebar a {
+    min-width: fit-content;
+    font-size: 17px;
+    padding: 10px;
+  }
+
+  .dashboard-content {
+    padding: 10px;
+  }
+
+}
+ 
